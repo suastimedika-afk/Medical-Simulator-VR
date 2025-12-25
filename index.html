@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medical Simulator VR</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Medical Simulator VR is a Virtual Reality-based medical training solution for childbirth procedures.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f4c75, #1fa2a6, #8fd3c8);
+            color: #ffffff;
+        }
+
+        /* NAVBAR */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(8px);
+            padding: 14px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        header .logo {
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        header nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 24px;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        header nav a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 120px 24px 40px;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            opacity: 0.95;
+        }
+
+        /* SECTION */
+        .section {
+            background: #ffffff;
+            color: #333;
+            padding: 60px 24px;
+        }
+
+        .section .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .section h2 {
+            font-size: 26px;
+            margin-bottom: 16px;
+            color: #0f4c75;
+        }
+
+        .section ul {
+            margin-top: 16px;
+            padding-left: 20px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        /* WARNING */
+        .warning {
+            background: #fff3cd;
+            border-left: 6px solid #ff9800;
+            padding: 20px;
+            margin-top: 32px;
+        }
+
+        /* NOTE */
+        .note {
+            background: #eef5ff;
+            border-left: 6px solid #4a90e2;
+            padding: 20px;
+            margin-top: 24px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: rgba(0,0,0,0.35);
+            text-align: center;
+            padding: 24px;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            header nav a {
+                margin-left: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Medical Simulator VR</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="https://suastimedika-afk.github.io/Privacy-Policy-Medical-Simulator-VR/" target="_blank">
+            Privacy Policy
+        </a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Virtual Reality Medical Training</h1>
+        <p>
+            Medical Simulator VR is a Virtual Reality-based medical training solution
+            designed for healthcare professionals, medical residents, and
+            midwifery or nursing students.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>About the Simulation</h2>
+        <p>
+            Medical Simulator VR delivers an immersive experience for managing
+            childbirth procedures in real-time with high clinical accuracy.
+            Through VR technology, users can practice safely in a controlled
+            educational environment.
+        </p>
+
+        <ul>
+            <li>Hands-on motor skill training for delivery room procedures</li>
+            <li>Clinical decision-making under realistic conditions</li>
+            <li>Labor complication recognition and management</li>
+        </ul>
+
+        <p>
+            This simulation aims to reduce medical errors and improve practitioner
+            readiness before working in real-world delivery room environments.
+        </p>
+
+        <div class="warning">
+            <strong>Content Warning (18+)</strong>
+            <p>
+                This simulation contains explicit medical content, including
+                graphic representations of human reproductive anatomy and
+                realistic childbirth processes.
+                Intended solely for medical education and professional training.
+            </p>
+        </div>
+
+        <div class="note">
+            <strong>Important Note</strong>
+            <p>
+                This application is an educational tool and does not constitute
+                medical advice for the general public. All procedures are based
+                on standard medical operating protocols and should be used under
+                the supervision of qualified instructors.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Medical Simulator VR. All rights reserved.
+</footer>
+
+</body>
+</html>
